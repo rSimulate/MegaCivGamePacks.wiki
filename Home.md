@@ -157,11 +157,11 @@ UU: El Infantry (replaces Spearman) - +50% damage if your empire has a religion
 
 2. Phrygia led by Midas
 
-UA: Rich in Fortresses - Fort improvements made twice as fast. City defense is increased by 50%
+UA: The Idaean Dactyls - Iron resources doubled. Recieve a great musician at the discovery of Bronze Working
 
-UB: Phrygian tomb (replaces Monument) - +1 faith
+UB: Phrygian Tumulus (replaces Monument) - +1 faith
 
-UU: 
+UU: Galatian Spearman (replaces Spearman) - Gain gold from kills 
 
 
 Note: ryanjames is creating an Elam civ so maybe we can use that. Also, JFD is working on an Egypt split.
