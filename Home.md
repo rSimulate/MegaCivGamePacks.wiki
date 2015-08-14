@@ -144,5 +144,24 @@ UB: Ziggurat
 
 UU: Vulture
 
+Custom Civilizations:
+
+
+1. Ugarit led by Niqmaddu II
+
+UA: Seaport of Mesopotamia: +10% gold in the capital if you have both a land and a sea trade route
+
+UB: Temple of Baal (replaces Temple) - +1 additional faith and +1 tourism after archaeology
+
+UU: El Infantry (replaces Spearman) - +50% damage if your empire has a religion
+
+2. Phrygia led by Midas
+
+UA: Rich in Fortresses - Fort improvements made twice as fast. City defense is increased by 50%
+
+UB: Phrygian tomb (replaces Monument) - +1 faith
+
+UU: 
+
 
 Note: ryanjames is creating an Elam civ so maybe we can use that. Also, JFD is working on an Egypt split.
