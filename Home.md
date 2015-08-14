@@ -38,7 +38,7 @@ UA: Advanced Construction - Start off with Mining, Pottery, Calendar and Masonry
 UB: Communal Storage
 UU: Hunter Gatherer
 
-7.The Hittites led by Suppiluliumas I
+7. The Hittites led by Suppiluliumas I
 UA: Bond and Oath - Rival Civilizations suffer increased city-state influence decay with any city-state which you have greater influence. Allied city-stat units have +20% combat strength.
 UB: Bloomery
 UU: Heavy Chariot
